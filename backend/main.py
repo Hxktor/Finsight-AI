@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from models import Transaction
+from schemas import Transaction
 
 app = FastAPI(title="FinSight AI")
 
